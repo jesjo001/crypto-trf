@@ -13,7 +13,7 @@ import NgNIcon from '@/assets/ngn.svg?react';
 import UsdTBnbIcons from '@/assets/usdt-bnb.svg?react';
 import UsdTCeloIcons from '@/assets/usdt-celo.svg?react';
 import UsdTTonIcons from '@/assets/usdt-ton.svg?react';
-import WalletConnectIcons from '@/assets/walletconnect.svg?react';
+import WalletConnectIcons from '@/assets/WalletConnect.svg?react';
 import WalletsIcons from '@/assets/Wallet.svg?react';
 import MetamaskIcons from '@/assets/metamask.svg?react';
 import RainbowIcons from '@/assets/rainbow.svg?react';
